@@ -1,6 +1,6 @@
 ## Hi there! ᕕ( ᐛ )ᕗ
 
-I'm [Ankush](https://x.com/ankushKun_), a full-stack developer and community builder [![Portfolio](https://img.shields.io/badge/View_Portfolio-1C1C1C?style=flat&logo=codementor&logoColor=white)](https://ankush.one)
+I'm [Ankush](https://x.com/ankushKun_), a full-stack developer and community builder [![Portfolio](https://img.shields.io/badge/View_Portfolio-1C1C1C?style=flat&logo=codementor&logoColor=white)](https://ankushkun.com)
 
 I love turning ideas into products.  
 I build consumer apps, developer tools, web3 infra, and occasionally tinker with hardware projects. Lately that means a lot of Nintendo 3DS homebrew.
@@ -9,7 +9,7 @@ These days I'm the **Co-founder & CTO** of [Construct Computer](https://construc
 
 ## Recently built
 - [Construct Computer](https://construct.computer) - AI employees that each get their own cloud computer with a browser, terminal, files and email. Finished [**#1 Product of the Day**](https://www.producthunt.com/products/construct-computer) on Product Hunt on 23 Aug 2026 🏆
-- [sh23ds](https://github.com/ankushKun/sh23ds) - Silent Hill 2 running natively on the Nintendo 3DS. The PC Director's Cut rebuilt in C with the Enhanced Edition's fixes, no emulation, and a [browser packer](https://ankush.one/sh23ds/packer.html) that converts your own copy of the game.
+- [sh23ds](https://github.com/ankushKun/sh23ds) - Silent Hill 2 running natively on the Nintendo 3DS. The PC Director's Cut rebuilt in C with the Enhanced Edition's fixes, no emulation, and a [browser packer](https://ankushkun.com/sh23ds/packer.html) that converts your own copy of the game.
 - [3dsDL](https://github.com/ankushKun/3dsDL) - Download files straight onto your 3DS from a link, a QR code or your phone, over verified HTTPS with resume. Installs CIAs and manages titles and saves, built as a modern replacement for FBI.
 - [3dsFM](https://github.com/ankushKun/3dsFM) - A music player for the 3DS with cover flow, tags and cover art from the SD card, and playback that keeps going with the lid closed.
 - [NepoNet](https://nepotism.network) - Warm intro finder for X that maps the friend-of-a-friend chain to anyone and drafts the first ask. Launched on [Product Hunt](https://www.producthunt.com/products/nepo-network) on 18 Sep 2026 and finished #9 of the day.
@@ -26,10 +26,10 @@ These days I'm the **Co-founder & CTO** of [Construct Computer](https://construc
 - [BetterIDEa](https://betteridea.ar.io) - Dev tooling suite with 30K+ users, acquired by [Forward Research](https://fwd.arweave.net/).
 
 ### Archived
-- [TradeX Cards](https://ankush.one/projects/2026.pokeperps/) - Trade Pokemon cards like stocks on-chain (started as PokePerps), shut down in March 2026.
-- [Pump My Claw](https://ankush.one/projects/2026.pumpmyclaw/) - Managed AI agents for trading with a self-reinforcing token economy.
-- [My Pokemon Scanner](https://ankush.one/projects/2026.pokemon-scanner/) - Pokemon card value analyzer that runs entirely in the browser.
-- [CommentKit](https://ankush.one/projects/2026.commentkit/) - Commenting solution for static websites.
+- [TradeX Cards](https://ankushkun.com/projects/pokeperps/) - Trade Pokemon cards like stocks on-chain (started as PokePerps), shut down in March 2026.
+- [Pump My Claw](https://ankushkun.com/projects/pumpmyclaw/) - Managed AI agents for trading with a self-reinforcing token economy.
+- [My Pokemon Scanner](https://ankushkun.com/projects/pokemon-scanner/) - Pokemon card value analyzer that runs entirely in the browser.
+- [CommentKit](https://ankushkun.com/projects/commentkit/) - Commenting solution for static websites.
 
 <div align="center">
 
